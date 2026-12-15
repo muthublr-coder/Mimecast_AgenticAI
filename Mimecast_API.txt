@@ -1,0 +1,3 @@
+Please see API 2.0 keys below, if you run into any issues, please let me know
+Client ID: GprrtQa8H8ouxIHMfXv3hnetyYj25L7IAvfa1OUGXqpWSboR
+Client Secret: 07zeHIwUAUWdphaTcB2EsYKY8EAMiOYsPImR7jzrw6OfjLkAeLcusiei5j1frON3
