@@ -1,0 +1,7 @@
+http://10.254.10.170:4000/v1
+
+model name "qwen38-27b"
+
+sk-tro-PN36VBKxpX6S5zrHiXVjFril7tPIX1Q8NMRbj7PRews
+
+ 
