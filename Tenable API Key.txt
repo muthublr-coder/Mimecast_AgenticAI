@@ -1,0 +1,15 @@
+URL: https://nv-tenablesc1d/
+
+Your API Key
+Access Key:
+8cb272cc17ec4f33addffed2f1b54c8a
+ 
+Secret Key:
+1c4de2ca270b46ba82e7b95b480a7e55
+
+
+scan the Plugin and find the asset. 
+
+History data of the affected asset version(some CVE was there and have plugin). E.g.: 
+
+Asset and business impact , asset exploit(internal and external)
